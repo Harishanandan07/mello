@@ -10,10 +10,20 @@
 </p>
 
 <p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/Live%20demo-coming%20soon-74e4ff?style=for-the-badge" alt="Live demo"/></a>
+  <a href="https://mello-plum.vercel.app"><img src="https://img.shields.io/badge/Live%20demo-mello--plum.vercel.app-74e4ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"/></a>
   <img src="https://img.shields.io/badge/PWA-installable-5a0fc8?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA"/>
   <img src="https://img.shields.io/badge/Works-offline-2ea44f?style=for-the-badge" alt="Works offline"/>
   <img src="https://img.shields.io/badge/Uploads-none-black?style=for-the-badge" alt="No uploads"/>
+</p>
+
+<p align="center">
+  <a href="https://mello-plum.vercel.app"><b>Open mello STUDIO →</b></a>
+  &nbsp;·&nbsp;
+  <a href="#features">Features</a>
+  &nbsp;·&nbsp;
+  <a href="#getting-started">Run locally</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Harishanandan07/mello/issues">Report a bug</a>
 </p>
 
 ---
@@ -111,9 +121,11 @@ Then open <http://localhost:8000>.
 
 ## Deployment
 
-mello is a static site, so it deploys to any static host as-is.
+mello is a static site, so it deploys to any static host as-is. The live version runs on Vercel at **<https://mello-plum.vercel.app>**, and every push to `main` redeploys it automatically.
 
-**Vercel**
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FHarishanandan07%2Fmello)
+
+**Vercel (manual)**
 1. Import the repo at [vercel.com/new](https://vercel.com/new).
 2. Framework preset: **Other**. Leave the build command and output directory empty.
 3. Deploy.
